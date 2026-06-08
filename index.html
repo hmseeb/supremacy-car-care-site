@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Supremacy Car Care – Premium mobile car detailing in Paso Robles, CA. Interior & exterior detailing, paint protection, headlight restoration. Call (805) 748-6775." />
+  <meta name="keywords" content="car detailing, mobile detailing, auto detailing, Paso Robles, car care, paint protection, headlight restoration, interior detailing, exterior detailing" />
+  <meta property="og:title" content="Supremacy Car Care | Premium Auto Detailing – Paso Robles, CA" />
+  <meta property="og:description" content="Professional mobile car detailing services in Paso Robles, CA. 7 days a week, 8am–7pm." />
+  <meta property="og:type" content="website" />
+  <title>Supremacy Car Care | Premium Auto Detailing – Paso Robles, CA</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23c8a84b'/><text y='.9em' font-size='80' x='10'>&#x1F697;</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" aria-label="Supremacy Car Care home">
+        <span class="logo-icon">&#9670;</span>
+        <span class="logo-text">Supremacy<br /><span class="logo-sub">Car Care</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="tel:8057486775" class="nav-cta btn btn-gold">Call Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=1600&auto=format&fit=crop&q=80"
+          alt="Professional car detailing – a gleaming black vehicle being hand-polished"
+          class="hero-img"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow">Paso Robles, CA &mdash; Mobile &amp; In-Person Detailing</p>
+        <h1 class="hero-title">
+          Supremacy<br />
+          <span class="hero-title-accent">Car Care</span>
+        </h1>
+        <p class="hero-tagline">Where Every Detail Matters</p>
+        <p class="hero-desc">Premium auto detailing services delivered to your door, 7 days a week. From a quick wash to a full showroom-quality detail — we treat your vehicle like it deserves.</p>
+        <div class="hero-actions">
+          <a href="tel:8057486775" class="btn btn-gold btn-lg">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now
+          </a>
+          <a href="#services" class="btn btn-outline-white btn-lg">Our Services</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge">
+            <span class="badge-icon">&#10003;</span>
+            <span>Mobile Service</span>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">&#10003;</span>
+            <span>7 Days a Week</span>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">&#10003;</span>
+            <span>8am – 7pm Daily</span>
+          </div>
+        </div>
+      </div>
+      <a href="#services" class="hero-scroll" aria-label="Scroll to services">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <section class="trust-bar" aria-label="Business highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="trust-body">
+            <strong>Fully Insured</strong>
+            <span>Peace of mind on every job</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="trust-body">
+            <strong>Open 7 Days</strong>
+            <span>8:00 AM – 7:00 PM daily</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div class="trust-body">
+            <strong>We Come to You</strong>
+            <span>Mobile service throughout Paso Robles</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="trust-body">
+            <strong>5-Star Results</strong>
+            <span>Showroom quality every time</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">What We Offer</p>
+          <h2 class="section-title" id="services-heading">Our Detailing Services</h2>
+          <p class="section-desc">From a thorough interior deep-clean to a full exterior paint correction, every service is performed with premium products and professional care.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card" aria-label="Exterior Detailing">
+            <div class="service-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&auto=format&fit=crop&q=80"
+                alt="Exterior car detailing – hand-washing a vehicle's body with professional foam and mitt"
+                class="service-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+              </div>
+              <h3 class="service-title">Exterior Detailing</h3>
+              <p class="service-desc">Hand wash, clay bar decontamination, tire dressing, window cleaning, and a deep rinse that leaves your paint spotless and protected.</p>
+              <a href="tel:8057486775" class="btn btn-ghost">Get a Quote</a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--featured" aria-label="Full Detail Package">
+            <div class="service-badge">Most Popular</div>
+            <div class="service-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop&q=80"
+                alt="Full car detail – professional detailer buffing and polishing a luxury vehicle to a mirror shine"
+                class="service-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <h3 class="service-title">Full Detail Package</h3>
+              <p class="service-desc">Our signature top-to-bottom treatment. Complete interior + exterior detail, decontamination, polish, and a protective finish — the ultimate reset for your vehicle.</p>
+              <a href="tel:8057486775" class="btn btn-gold">Get a Quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" aria-label="Interior Detailing">
+            <div class="service-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=600&auto=format&fit=crop&q=80"
+                alt="Interior car detailing – vacuuming and shampooing car seats and carpet for a deep clean"
+                class="service-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+              </div>
+              <h3 class="service-title">Interior Detailing</h3>
+              <p class="service-desc">Deep vacuum, steam cleaning, seat shampooing, dashboard conditioning, and odor elimination. We restore your cabin to like-new condition.</p>
+              <a href="tel:8057486775" class="btn btn-ghost">Get a Quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" aria-label="Paint Protection">
+            <div class="service-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&auto=format&fit=crop&q=80"
+                alt="Car paint protection – applying ceramic coating or paint sealant to a vehicle's hood"
+                class="service-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 class="service-title">Paint Protection</h3>
+              <p class="service-desc">Sealants and ceramic-grade coatings that shield your paint from UV rays, contaminants, and water spots — keeping your vehicle looking new for longer.</p>
+              <a href="tel:8057486775" class="btn btn-ghost">Get a Quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" aria-label="Headlight Restoration">
+            <div class="service-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&auto=format&fit=crop&q=80"
+                alt="Headlight restoration – restoring cloudy, yellowed headlights to crystal-clear clarity"
+                class="service-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+              </div>
+              <h3 class="service-title">Headlight Restoration</h3>
+              <p class="service-desc">Remove oxidation and yellowing from foggy headlights, restoring brightness, clarity, and safety while improving the overall look of your vehicle.</p>
+              <a href="tel:8057486775" class="btn btn-ghost">Get a Quote</a>
+            </div>
+          </article>
+
+          <article class="service-card" aria-label="Mobile Detailing">
+            <div class="service-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&auto=format&fit=crop&q=80"
+                alt="Mobile car detailing – professional detailer arriving at a customer's home or office to detail their vehicle"
+                class="service-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/><rect x="9" y="11" width="14" height="10" rx="2" ry="2"/><circle cx="12" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
+              </div>
+              <h3 class="service-title">Mobile Detailing</h3>
+              <p class="service-desc">We come to your home, office, or anywhere in the Paso Robles area. No need to drop your car off — we bring the equipment and expertise to you.</p>
+              <a href="tel:8057486775" class="btn btn-ghost">Get a Quote</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="services-cta">
+          <p>Not sure which service is right for you? Give us a call and we'll recommend the best option for your vehicle.</p>
+          <a href="tel:8057486775" class="btn btn-gold btn-lg">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (805) 748-6775
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-images" aria-hidden="true">
+          <div class="about-img-main">
+            <img
+              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700&auto=format&fit=crop&q=80"
+              alt="Supremacy Car Care professional detailing a pristine sports car in Paso Robles, CA"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-img-accent">
+            <img
+              src="https://images.unsplash.com/photo-1591197172062-c718f82aba20?w=400&auto=format&fit=crop&q=80"
+              alt="Close-up of professional car detailing – foam and microfiber mitt on paintwork"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-years">
+            <span class="about-years-num">5+</span>
+            <span class="about-years-label">Years of<br />Excellence</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">About Us</p>
+          <h2 class="section-title" id="about-heading">Passion for Perfection in Every Detail</h2>
+          <p class="about-text">At Supremacy Car Care, we believe your vehicle deserves the best. Based in Paso Robles, CA, we are a dedicated mobile auto detailing company serving drivers throughout the Central Coast. Our team brings professional-grade products and obsessive attention to detail directly to your doorstep.</p>
+          <p class="about-text">Whether you drive a daily commuter or a prized weekend car, we treat every vehicle with the same level of care and precision. From a thorough interior deep-clean to a showroom-quality exterior polish, we are committed to delivering results that exceed your expectations — every single time.</p>
+          <ul class="about-list" role="list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Premium professional-grade detailing products
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Fully mobile — we come to you, 7 days a week
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Meticulous interior and exterior care
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Serving Paso Robles and surrounding areas
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-gold btn-lg">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Customer Reviews</p>
+          <h2 class="section-title" id="testimonials-heading">What Our Customers Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-text">"Absolutely incredible work! My car looks better than it did when I drove it off the lot. The full detail package was worth every penny. They came right to my house — couldn't be more convenient."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MR</div>
+              <div>
+                <cite class="testimonial-name">Mike R.</cite>
+                <span class="testimonial-location">Paso Robles, CA</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-text">"Had my headlights restored and couldn't believe the difference. They were completely yellow and foggy — now they're crystal clear. Fast, professional, and reasonably priced. Highly recommend!"</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">SL</div>
+              <div>
+                <cite class="testimonial-name">Sarah L.</cite>
+                <span class="testimonial-location">Atascadero, CA</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#c8a84b" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-text">"I booked an interior detail and was blown away. My kids had totally trashed the backseat — stains, crumbs, the works. Supremacy Car Care made it look brand new. Will definitely be a repeat customer."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">JT</div>
+              <div>
+                <cite class="testimonial-name">James T.</cite>
+                <span class="testimonial-location">Templeton, CA</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="cta-banner" aria-label="Call to action">
+      <div class="cta-banner-bg">
+        <img
+          src="https://images.unsplash.com/photo-1590362891991-f776e747a588?w=1600&auto=format&fit=crop&q=70"
+          alt="Gleaming car exterior after a professional detail — deep gloss black paint reflecting surroundings"
+          loading="lazy"
+        />
+        <div class="cta-banner-overlay"></div>
+      </div>
+      <div class="container cta-banner-content">
+        <h2 class="cta-banner-title">Ready for a Spotless Ride?</h2>
+        <p class="cta-banner-desc">Book your detail today — we come to you anywhere in the Paso Robles area, 7 days a week.</p>
+        <div class="cta-banner-actions">
+          <a href="tel:8057486775" class="btn btn-gold btn-lg">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (805) 748-6775
+          </a>
+          <a href="mailto:info@supremacycarcare.com" class="btn btn-outline-white btn-lg">Email Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Get in Touch</p>
+          <h2 class="section-title" id="contact-heading">Contact Us</h2>
+          <p class="section-desc">We're available 7 days a week. Call, email, or fill out the form below and we'll get back to you quickly.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <strong>Phone</strong>
+                <a href="tel:8057486775">(805) 748-6775</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <strong>Email</strong>
+                <a href="mailto:info@supremacycarcare.com">info@supremacycarcare.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <strong>Service Area</strong>
+                <span>Paso Robles, CA 93446<br />& surrounding areas</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <strong>Business Hours</strong>
+                <span>Monday – Sunday<br />8:00 AM – 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Smith" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(805) 555-0100" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="exterior">Exterior Detailing</option>
+                <option value="interior">Interior Detailing</option>
+                <option value="full">Full Detail Package</option>
+                <option value="paint">Paint Protection</option>
+                <option value="headlight">Headlight Restoration</option>
+                <option value="mobile">Mobile Detailing</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your vehicle and what you need..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-lg btn-full">Send Message</button>
+            <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Thanks! We'll be in touch shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo" aria-label="Supremacy Car Care home">
+          <span class="logo-icon">&#9670;</span>
+          <span class="logo-text">Supremacy<br /><span class="logo-sub">Car Care</span></span>
+        </a>
+        <p class="footer-tagline">Where Every Detail Matters</p>
+        <p class="footer-location">Paso Robles, CA 93446</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#services">Exterior Detailing</a></li>
+          <li><a href="#services">Interior Detailing</a></li>
+          <li><a href="#services">Full Detail Package</a></li>
+          <li><a href="#services">Paint Protection</a></li>
+          <li><a href="#services">Headlight Restoration</a></li>
+          <li><a href="#services">Mobile Detailing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-contact-list" role="list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:8057486775">(805) 748-6775</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@supremacycarcare.com">info@supremacycarcare.com</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon – Sun: 8:00 AM – 7:00 PM</span>
+          </li>
+        </ul>
+        <a href="tel:8057486775" class="btn btn-gold footer-btn">Call Now</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="footer-year">2026</span> Supremacy Car Care. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA -->
+  <div class="sticky-cta" id="sticky-cta" aria-label="Sticky call to action">
+    <a href="tel:8057486775" class="btn btn-gold">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Now
+    </a>
+    <a href="#contact" class="btn btn-dark">Get a Quote</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
